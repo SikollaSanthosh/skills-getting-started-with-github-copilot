@@ -10,21 +10,25 @@ A super simple FastAPI application that allows students to view and sign up for 
 
 ## Getting Started
 
-1. Install the dependencies:
+From the repository root, install the dependencies and start the application:
 
-   ```
-   pip install fastapi uvicorn
-   ```
+```
+python -m pip install -r requirements.txt
+uvicorn app:app --reload --app-dir src
+```
 
-2. Run the application:
+Then open:
+- Application: http://localhost:8000
+- API documentation: http://localhost:8000/docs
+- Alternative documentation: http://localhost:8000/redoc
 
-   ```
-   python app.py
-   ```
+## Tests
 
-3. Open your browser and go to:
-   - API documentation: http://localhost:8000/docs
-   - Alternative documentation: http://localhost:8000/redoc
+From the repository root, run:
+
+```
+python -m pytest
+```
 
 ## API Endpoints
 
